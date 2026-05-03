@@ -110,7 +110,7 @@ Result SurfaceImpl::init(DeviceImpl* device, WindowHandle windowHandle)
         if (format != Format::Undefined)
             m_supportedFormats.push_back(format);
         if (preferredFormat == Format::Undefined &&
-            (format == Format::RGBA8UnormSrgb || format == Format::BGRA8UnormSrgb || format == Format::BGRX8UnormSrgb))
+            (format == Format::RGBA8Unorm || format == Format::BGRA8Unorm || format == Format::BGRX8Unorm))
             preferredFormat = format;
     }
     if (preferredFormat == Format::Undefined && !m_supportedFormats.empty())
